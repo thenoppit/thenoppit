@@ -1,44 +1,31 @@
-<div align="center">
-
-# Hi, Im Theo Locke
-
-![status](https://img.shields.io/badge/status-online-2da44e?style=flat-square&logo=linux&logoColor=white)
-
-</div>
-
 <pre align="center">
-     ___           ___           ___       ___       ___     
-    /\__\         /\  \         /\__\     /\__\     /\  \    
-   /:/  /        /::\  \       /:/  /    /:/  /    /::\  \   
-  /:/__/        /:/\:\  \     /:/  /    /:/  /    /:/\:\  \  
- /::\  \ ___   /::\~\:\  \   /:/  /    /:/  /    /:/  \:\  \ 
-/:/\:\  /\__\ /:/\:\ \:\__\ /:/__/    /:/__/    /:/__/ \:\__\
-\/__\:\/:/  / \:\~\:\ \/__/ \:\  \    \:\  \    \:\  \ /:/  /
-     \::/  /   \:\ \:\__\    \:\  \    \:\  \    \:\  /:/  / 
-     /:/  /     \:\ \/__/     \:\  \    \:\  \    \:\/:/  /  
-    /:/  /       \:\__\        \:\__\    \:\__\    \::/  /   
-    \/__/         \/__/         \/__/     \/__/     \/__/    
+     ___           ___           ___       ___       ___        
+    /\__\         /\  \         /\__\     /\__\     /\  \       
+   /:/  /        /::\  \       /:/  /    /:/  /    /::\  \      
+  /:/__/        /:/\:\  \     /:/  /    /:/  /    /:/\:\  \     
+ /::\  \ ___   /::\~\:\  \   /:/  /    /:/  /    /:/  \:\  \    
+/:/\:\  /\__\ /:/\:\ \:\__\ /:/__/    /:/__/    /:/__/ \:\__\   
+\/__\:\/:/  / \:\~\:\ \/__/ \:\  \    \:\  \    \:\  \ /:/  /   
+     \::/  /   \:\ \:\__\    \:\  \    \:\  \    \:\  /:/  /    
+     /:/  /     \:\ \/__/     \:\  \    \:\  \    \:\/:/  /     
+    /:/  /       \:\__\        \:\__\    \:\__\    \::/  /      
+    \/__/         \/__/         \/__/     \/__/     \/__/       
 </pre>
 
-<pre>
-$ whoami
-Theo Locke
+<pre align="center">
+-thenoppit@locke--------------------------------------------------------
+. OS: ......................................... MacOS, Windows 10, Linux
+. Kernel: ..................................................... Engineer
+. Objective: ......................... Always building, always learning.
+. IDE: ...................................... VS Code 1.148.0 (or later)
+. Languages.Programming: ................................. Python, C/C++
+. Languages.Real: .............................................. English
+. Hobbies.Software: ................. Local LLMs, Meshtastic, Linux, Git
+. Hobbies.Hardware: ............... 3D printing, LoRa, Raspberry Pi, ESP
+. Projects: ................................................ (see repos)
 
-$ uname -a
-Apple · Windows · Linux
-
-$ cat /objective.txt
-Always learn
-
-$ cat /role.txt
-Engineer · IoT · Embedded · 3D Printing
-
-$ cat /hobbies.txt
-LoRa · Meshtastic · Hardware · Bits & bytes
-
-$ date
-epoch start: 03/05/2006
-
-$ contact
-github.com/thenoppit
+-Contact----------------------------------------------------------------
+Email.Personal: ............................... theo.locke.uk@icloud.com
+Linkedin: ................................................... Theo Locke
+Discord: ..................................................... TheNoppit
 </pre>
