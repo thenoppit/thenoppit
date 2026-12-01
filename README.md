@@ -51,8 +51,8 @@ A pocket-sized LoRa Meshtastic node â€” chat off-grid, no phone signal needed! ð
 
 <div align="center">
 
-![Theo's GitHub stats](https://github-readme-stats.vercel.app/api?username=thenoppit&show_icons=true&theme=tokyonight)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thenoppit&layout=compact&theme=tokyonight)
+![Theo's GitHub stats](https://github-stats-extended.vercel.app/api?username=thenoppit&show_icons=true&theme=tokyonight)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=thenoppit&layout=compact&theme=tokyonight)
 
 </div>
 
