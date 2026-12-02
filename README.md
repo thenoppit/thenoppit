@@ -31,9 +31,9 @@
 . Hobbies.Hardware: ............... 3D printing, LoRa, Raspberry Pi, ESP
 . Projects: ...................... github.com/thenoppit?tab=repositories
 -Contact----------------------------------------------------------------
-. Email.Personal: ............................... theo.locke.uk@icloud.com
-. Linkedin: ................................................... Theo Locke
-. Discord: ..................................................... TheNoppit
+. Email.Personal: ............................. theo.locke.uk@icloud.com
+. Linkedin: ................................................. Theo Locke
+. Discord: ................................................... TheNoppit
 
 C|_|
 </pre>
