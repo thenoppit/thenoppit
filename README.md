@@ -17,17 +17,17 @@
 . OS: ............................................... Human (Ver: Gen Z)
 . Parameters: .............................................. Male, Human 
 . Humor setting: ..................................................... 8
-. Prosessing power: ........................ Overclocked and undervolted 
+. Processing power: ........................ Overclocked and undervolted 
 . Kernel: ..................................................... Engineer
 . Objective: .......................... Always building, always learning
-. Other OS: ................................... MacOS, Windows 10, Linux
+-workbench--------------------------------------------------------------
+. OS Used: .................................... MacOS, Windows 10, Linux
 . IDE: ...................................... VS Code 1.148.0 (or later)
 . Languages.Programming: ................................. Python, C/C++
 . Languages.Real: .............................................. English
 . Hobbies.Software: ................. Local LLMs, Meshtastic, Linux, Git
 . Hobbies.Hardware: ............... 3D printing, LoRa, Raspberry Pi, ESP
-. Projects: ................................................ (see repos)
-
+. Projects: ...................... github.com/thenoppit?tab=repositories
 -Contact----------------------------------------------------------------
 Email.Personal: ............................... theo.locke.uk@icloud.com
 Linkedin: ................................................... Theo Locke
