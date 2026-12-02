@@ -14,9 +14,13 @@
 
 <pre align="center">
 -thenoppit@locke--------------------------------------------------------
-. OS: ......................................... MacOS, Windows 10, Linux
+. OS: ............................................... Human (Ver: Gen Z)
+. Parameters: .............................................. Male, Human 
+. Humor setting: ..................................................... 8
+. Prosessing power: ........................ Overclocked and undervolted 
 . Kernel: ..................................................... Engineer
-. Objective: ......................... Always building, always learning.
+. Objective: .......................... Always building, always learning
+. Other OS: ................................... MacOS, Windows 10, Linux
 . IDE: ...................................... VS Code 1.148.0 (or later)
 . Languages.Programming: ................................. Python, C/C++
 . Languages.Real: .............................................. English
