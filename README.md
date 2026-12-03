@@ -38,3 +38,15 @@
 C|_|
 </pre>
 
+
+<pre align="center">
+-Activity----------------------------------------------------------------
+. Status:             ..........................................◉ online
+. Last active:        ........................................2026-12-02
+</pre>
+
+<div align="center">
+
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=thenoppit&layout=compact&theme=tokyonight&langs_count=3)
+
+</div>
