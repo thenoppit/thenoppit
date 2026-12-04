@@ -37,9 +37,3 @@
 
 C|_|
 </pre>
-
-<div align="center">
-
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=thenoppit&layout=compact&langs_count=2&hide_progress=true&bg_color=000000&text_color=ffffff&title_color=ffffff&border_color=ffffff&icon_color=ffffff)
-
-</div>
