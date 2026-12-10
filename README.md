@@ -27,7 +27,7 @@
 . Languages.Real: .............................................. English
 . Hobbies.Software: ................. Local LLMs, Meshtastic, Linux, Git
 . Hobbies.Hardware: ............... 3D printing, LoRa, Raspberry Pi, ESP
-. Projects: ...................... [github.com/thenoppit?tab=repositories](https://github.com/thenoppit?tab=repositories)
+. Projects: ...................... <a href="https://github.com/thenoppit?tab=repositories">github.com/thenoppit?tab=repositories</a>
 -Contact----------------------------------------------------------------
 . Email.Personal: ............................. theo.locke.uk@icloud.com
 . Linkedin: ................................................. Theo Locke
