@@ -12,8 +12,6 @@
     \/__/         \/__/         \/__/     \/__/     \/__/       
 </pre>
 
-
-
 <pre align="center">
 -thenoppit@locke--------------------------------------------------------
 . OS: ............................................... Human (Ver: Gen Z)
@@ -25,11 +23,11 @@
 -workbench--------------------------------------------------------------
 . OS Used: .................................... MacOS, Windows 10, Linux
 . IDE: ...................................... VS Code 1.148.0 (or later)
-. Languages.Programming: ................................. Python, C/C++
+. Languages.Programming: .......................... Python, C/C++, Cmake
 . Languages.Real: .............................................. English
 . Hobbies.Software: ................. Local LLMs, Meshtastic, Linux, Git
 . Hobbies.Hardware: ............... 3D printing, LoRa, Raspberry Pi, ESP
-. Projects: ...................... github.com/thenoppit?tab=repositories
+. Projects: ...................... [github.com/thenoppit?tab=repositories](https://github.com/thenoppit?tab=repositories)
 -Contact----------------------------------------------------------------
 . Email.Personal: ............................. theo.locke.uk@icloud.com
 . Linkedin: ................................................. Theo Locke
